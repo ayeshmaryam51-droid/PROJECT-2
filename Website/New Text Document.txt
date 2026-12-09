@@ -1,0 +1,4 @@
+<html>
+<h1 style="color: red;">BIO DATA FORM</h1>
+<body>
+<table border="05">
